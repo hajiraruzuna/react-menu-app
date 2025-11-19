@@ -1,0 +1,101 @@
+:root {
+  --bg: #f5f5f8;
+  --card: #ffffff;
+  --accent: #c0392b;
+  --muted: #555;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  font-family: "Inter", system-ui, Arial, sans-serif;
+  color: #222;
+}
+
+.container {
+  width: 92%;
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+.title {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 6px;
+}
+
+.tagline {
+  text-align: center;
+  margin-bottom: 24px;
+  font-style: italic;
+  color: var(--muted);
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 10px;
+  padding: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  border: 1px solid rgba(0,0,0,0.04);
+}
+
+.price {
+  font-weight: 700;
+  color: var(--accent);
+  margin: 6px 0;
+}
+
+.desc {
+  color: #444;
+  margin: 6px 0 10px;
+  font-size: 14px;
+}
+
+.category {
+  font-size: 13px;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.veg-badge {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #e6f7ea;
+  color: #2b8a42;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.nonveg-badge {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #fff0ea;
+  color: #9b3a2b;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.info-box {
+  padding: 18px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+  margin-top: 18px;
+}
+
+footer {
+  text-align: center;
+  margin-top: 20px;
+  color: var(--muted);
+  padding: 18px 0;
+}
